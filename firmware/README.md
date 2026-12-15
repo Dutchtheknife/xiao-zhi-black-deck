@@ -48,3 +48,7 @@ Download the [Dutch CyberWorks Black Deck Quick Start guide](../docs/Black%20dec
 Use the verified procedure in the [Dutch CyberWorks Black Deck Quick Start guide](../docs/Black%20deck%20qs.odt). For the LCDWiki reference, use the official [ES3C28P/ES3N28P XiaoZhi Quick Start manual](https://www.lcdwiki.com/res/ES3C28P/2.8inch_ESP32-S3%E5%B0%8F%E6%99%BAAI%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.pdf). Confirm the board is **ES3N28P (non-touch)** before flashing.
 
 This file documents the firmware artifact and our attribution. Third-party dependencies and assets may have separate licenses.
+
+## Guition JC4880P443C_I_W_Y 4.3-inch firmware
+
+See the [Gideon firmware and known camera issues](./Gideon_4.3_README.md) for the Guition ESP32-P4 board. This is a separate hardware target from the Black Deck 2.8-inch ESP32-S3.

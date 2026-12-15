@@ -13,6 +13,11 @@ This repository will document the development of a portable device combining emb
 - 3D-print preparation and fit testing
 - Setup notes and field observations
 
+## Firmware
+
+- [Guition JC4880P443C_I_W_Y 4.3-inch ESP32-P4 firmware and known camera issues](firmware/Gideon_4.3_README.md)
+- [Black Deck 2.8-inch ESP32-S3 firmware](firmware/README.md)
+
 ## Status
 
 Early development and documentation.
